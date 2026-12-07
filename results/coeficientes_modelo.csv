@@ -1,0 +1,23 @@
+﻿variable,coeficiente,interpretacion,magnitud
+llamadas_soporte,0.7874448948475536,Aumenta el riesgo estimado,0.7874448948475536
+metodo_pago_Débito automático,-0.7754236278946981,Reduce el riesgo estimado,0.7754236278946981
+satisfaccion,-0.38532791245486986,Reduce el riesgo estimado,0.38532791245486986
+tipo_plan_Prepago,0.3659090517943218,Aumenta el riesgo estimado,0.3659090517943218
+monto_factura,-0.3615717221265203,Reduce el riesgo estimado,0.3615717221265203
+metodo_pago_Efectivo,0.359753496108164,Aumenta el riesgo estimado,0.359753496108164
+metodo_pago_Yape/Plin,0.24333060497701203,Aumenta el riesgo estimado,0.24333060497701203
+tipo_plan_Postpago Básico,-0.21912211396007522,Reduce el riesgo estimado,0.21912211396007522
+metodo_pago_Tarjeta,0.17325995478818618,Aumenta el riesgo estimado,0.17325995478818618
+caidas_red_mes,0.1694653278382821,Aumenta el riesgo estimado,0.1694653278382821
+recargas_mes,0.16488650960824092,Aumenta el riesgo estimado,0.16488650960824092
+tipo_plan_Postpago Ilimitado,-0.1458665098555829,Reduce el riesgo estimado,0.1458665098555829
+consumo_datos_mb,-0.14192186002789087,Reduce el riesgo estimado,0.14192186002789087
+departamento_Arequipa,0.13604393368792,Aumenta el riesgo estimado,0.13604393368792
+velocidad_mbps,-0.09401153376367279,Reduce el riesgo estimado,0.09401153376367279
+departamento_Cusco,0.09130148637658181,Aumenta el riesgo estimado,0.09130148637658181
+minutos_llamadas,-0.08793013634684893,Reduce el riesgo estimado,0.08793013634684893
+departamento_Lima,-0.0818816545605243,Reduce el riesgo estimado,0.0818816545605243
+departamento_Junín,-0.07413744994898608,Reduce el riesgo estimado,0.07413744994898608
+edad,0.052572783245594376,Aumenta el riesgo estimado,0.052572783245594376
+departamento_Piura,-0.04862193047918846,Reduce el riesgo estimado,0.04862193047918846
+departamento_La Libertad,-0.021783957097139425,Reduce el riesgo estimado,0.021783957097139425
