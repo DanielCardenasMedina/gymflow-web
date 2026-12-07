@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChurnIA | Predicción de abandono</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand">Churn<span>IA</span></div><div class="sub">Sistema de predicción de abandono de clientes</div></header>
+<main><section class="hero"><div><p class="eyebrow">INTELIGENCIA ARTIFICIAL · MODELO PREDICTIVO</p><h1>Panel de análisis de clientes</h1><p>Evalúa el riesgo de abandono mediante el modelo de Regresión Logística entrenado para el proyecto.</p></div><div class="pill">Modelo activo · Regresión Logística</div></section>
+<section class="metrics" id="metrics"></section>
+<div class="layout"><section class="panel"><h2>Evaluar un cliente</h2><p class="muted">Completa los datos para calcular su probabilidad de abandono.</p>
+<form id="form">
+<div class="fields">
+<label>Edad<input name="edad" type="number" min="18" max="100" value="35" required></label>
+<label>Consumo de datos (MB)<input name="consumo_datos_mb" type="number" min="0" step="0.01" value="5000" required></label>
+<label>Minutos de llamadas<input name="minutos_llamadas" type="number" min="0" step="0.01" value="160" required></label>
+<label>Recargas al mes<input name="recargas_mes" type="number" min="0" step="1" value="1" required></label>
+<label>Monto de factura (S/)<input name="monto_factura" type="number" min="0" step="0.01" value="45" required></label>
+<label>Velocidad (Mbps)<input name="velocidad_mbps" type="number" min="0" step="0.01" value="20" required></label>
+<label>Caídas de red al mes<input name="caidas_red_mes" type="number" min="0" step="1" value="1" required></label>
+<label>Llamadas a soporte<input name="llamadas_soporte" type="number" min="0" step="1" value="1" required></label>
+<label>Satisfacción (1 a 5)<input name="satisfaccion" type="number" min="1" max="5" step="1" value="3" required></label>
+<label>Tipo de plan<select name="tipo_plan"><option>Postpago Básico</option><option>Postpago Ilimitado</option><option selected>Prepago</option></select></label>
+<label>Método de pago<select name="metodo_pago"><option>Débito automático</option><option>Efectivo</option><option>Tarjeta</option><option selected>Yape/Plin</option></select></label>
+<label>Departamento<select name="departamento"><option>Arequipa</option><option>Cusco</option><option>Junín</option><option>La Libertad</option><option selected>Lima</option><option>Piura</option></select></label>
+</div><button type="submit">Calcular predicción</button><button type="reset" class="secondary">Restablecer</button>
+</form></section>
+<section class="panel result" id="result"><div class="placeholder"><div class="target">◎</div><h2>Esperando evaluación</h2><p class="muted">Completa el formulario y selecciona “Calcular predicción”.</p></div></section></div>
+<section class="panel explain"><h2>¿Cómo interpreta el modelo?</h2><p>El sistema aplica la imputación por mediana y moda, la estandarización de variables numéricas y la codificación One-Hot de variables categóricas, igual que el pipeline entrenado. La probabilidad se compara con el umbral de 0.23.</p><p class="muted">Este prototipo es académico. Una predicción indica riesgo estimado, no certeza de que el cliente abandonará el servicio.</p></section>
+<footer>ChurnIA · Proyecto académico · Gestión de Sistemas e Informática</footer></main><script src="app.js"></script></body></html>

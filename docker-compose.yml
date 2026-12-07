@@ -1,7 +1,0 @@
-services:
-  churnia:
-    build: .
-    container_name: churnia_app
-    ports:
-      - "5000:5000"
-    restart: unless-stopped
