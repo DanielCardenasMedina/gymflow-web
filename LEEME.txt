@@ -1,9 +1,0 @@
-CHURNIA - VERSION PARA GITHUB PAGES
-
-1. Descomprime este ZIP.
-2. Sube index.html, app.js, style.css, model.json, metrics.json y .nojekyll a la raiz del repositorio gymflow-web.
-3. En GitHub: Settings > Pages > Deploy from a branch > main > /(root) > Save.
-4. Espera a que termine el despliegue y abre https://danielcardenasmedina.github.io/gymflow-web/.
-
-Esta version es estatica: el calculo se realiza en el navegador con los parametros exportados del pipeline LogisticRegression guardado en el proyecto. No necesita Flask, Render ni instalacion de Python.
-Los archivos originales de entrenamiento se conservan en el ZIP dentro de /original_backend, solo como respaldo y documentacion; GitHub Pages no los ejecuta.
